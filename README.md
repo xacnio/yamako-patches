@@ -20,6 +20,11 @@ This repository is private. Put a GitHub token that can read it in Yamako's Sett
 `xacnio/yamako-patches` as a patch bundle.
 
 <!-- PATCHES_START -->
+> **[v1.0.0](https://github.com/xacnio/yamako-patches/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**2 patches** across **0 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+
+| # | App | Patches | Version | Package |
+|---|---|---|---|---|
+| 1 | [**Universal**](PATCHES.md#universal) | 2 | — | — |
 <!-- PATCHES_END -->
 
 ## Building

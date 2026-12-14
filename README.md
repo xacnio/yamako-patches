@@ -16,8 +16,7 @@ online games do. Online games may ban accounts that use it.
 
 ## Adding to Yamako
 
-This repository is private. Put a GitHub token that can read it in Yamako's Settings, then add
-`xacnio/yamako-patches` as a patch bundle.
+Yamako comes with this bundle. To add it to Morphe Manager, add `xacnio/yamako-patches` as a patch source.
 
 <!-- PATCHES_START -->
 > **[v1.0.0](https://github.com/xacnio/yamako-patches/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**2 patches** across **0 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
